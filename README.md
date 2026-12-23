@@ -1,6 +1,6 @@
 # 🎤 SongHub Karaoke Companion
 
-![App Banner](songhub_logo.png)
+<img src="songhub_logo.png" alt="App Banner" width="500">
 
 A fast, offline Android karaoke songbook app designed for home singing setups. Browse thousands of song numbers quickly without needing an internet connection.
 
